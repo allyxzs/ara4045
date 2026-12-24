@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ARA 4045 Planner Anniversary">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17112b"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="150" fill="#ffffff" opacity="0.12"/>
+  <circle cx="1120" cy="280" r="110" fill="#fbbf24" opacity="0.22"/>
+  <text x="72" y="112" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fbbf24" letter-spacing="6">ARA 4045</text>
+  <text x="72" y="188" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Planner · Anniversary</text>
+  <text x="72" y="248" font-family="Arial, sans-serif" font-size="30" fill="#e9d5ff">Crystal core · local-first · EN / PT / ES</text>
+</svg>
