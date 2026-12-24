@@ -1,0 +1,20 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editores e sistema operacional
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporários
+tmp/
+*.log
